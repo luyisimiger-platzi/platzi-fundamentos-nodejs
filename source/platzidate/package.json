@@ -1,7 +1,7 @@
 {
-  "name": "platzidate",
-  "version": "1.0.0",
-  "description": "Utilidad para manejo de fechas",
+  "name": "my-platzidate",
+  "version": "1.0.1",
+  "description": "Utilidad para manejo de fechas (Prueba de publicación)",
   "main": "src/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
