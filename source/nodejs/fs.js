@@ -16,3 +16,6 @@ console.log(`update file: ${filename}`);
 // delete file
 fs.unlinkSync(filename)
 console.log(`delete file: ${filename}`);
+
+// verify file exists
+fs.existsSync(filename) // true or false
