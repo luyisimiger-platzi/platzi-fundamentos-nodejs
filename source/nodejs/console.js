@@ -24,3 +24,39 @@ for (let i=0 ; i < 1000000 ; i++) {
 }
 
 console.timeEnd("QQQ");
+
+// Count
+
+console.count("mykey");
+console.count("mykey");
+console.count("mykey");
+console.count("mykey");
+console.count("mykey");
+console.countReset("mykey");
+console.count("mykey");
+
+// Agrupacion
+
+console.group("BackOffice")
+console.log("Leonardo");
+console.log("Alfonso");
+console.group("Back");
+console.log("Diego");
+console.log("Jose");
+console.groupEnd(); // Back
+console.group("Complementos");
+console.log("Luis");
+console.log("Marco");
+console.groupEnd(); // Complementos
+console.groupEnd(); // BackOffice
+
+// Afirmaciones
+
+console.assert(1 === 1, 'Esto no se muestra');
+console.assert(1 === 2, 'Esto SI se muestra');
+
+// Clear
+
+// console.clear();
+
+console.trace("Mostrar pila de llamada actual");
