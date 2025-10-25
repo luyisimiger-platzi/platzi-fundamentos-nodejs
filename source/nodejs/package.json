@@ -13,6 +13,7 @@
   "author": "Luis Mejia",
   "license": "MIT",
   "dependencies": {
+    "dotenv": "^17.2.3",
     "isnumber": "^1.0.0"
   }
 }

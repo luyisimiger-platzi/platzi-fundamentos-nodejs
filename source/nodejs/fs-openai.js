@@ -1,6 +1,9 @@
 const fs = require("fs");
 const path = require("path");
 
+// Cargar variables de entorno ".env"
+const dotenv = require('dotenv')
+dotenv.config();
 
 async function transcribe(audioFilePath, apiKey) {
     try {
@@ -46,3 +49,14 @@ async function transcribe(audioFilePath, apiKey) {
     }
 }
 
+const audioPath = './assets/audio.mp3'
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
+
+transcribe(audioPath, OPENAI_API_KEY)
+    .then(texto => {
+        console.log("Transcripcion compleada");
+        console.log(texto);        
+    })
+    .catch(error => {
+        console.error("Transcripcion fallida", error);
+    });
