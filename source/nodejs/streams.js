@@ -1,7 +1,7 @@
 const fs = require('fs');
 
-const readableStream = fs.createReadStream('js.txt', { encoding: 'utf8' });
-const writableStream = fs.createWriteStream('output-js.txt');
+const readableStream = fs.createReadStream('assets/js.txt', { encoding: 'utf8' });
+const writableStream = fs.createWriteStream('assets/output-js.txt');
 
 readableStream.on('data', chunk => {
   console.log('Chunk:', chunk);
